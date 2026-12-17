@@ -8,6 +8,8 @@ This Project Two dashboard connects Python and Dash to the Austin Animal Center 
 
 - [ProjectTwoDashboard.ipynb](ProjectTwoDashboard.ipynb) — interactive dashboard and database connection test.
 - [CRUD_Python_Module.py](CRUD_Python_Module.py) — reusable MongoDB create, read, update, and delete operations.
+- [Project Two README (Word document)](CS-340%207-2%20Grazioso_Salvare_README.docx) — original project documentation, including dashboard screenshots.
+- [Grazioso Salvare Logo](Grazioso%20Salvare%20Logo.png) — dashboard image asset.
 
 To run the dashboard in the course's Codio/Jupyter environment, place the notebook, CRUD module, and Grazioso Salvare Logo.png in the same directory. Open the notebook and run the dashboard cell with the MongoDB service available. Enter the course database password when prompted; the published notebook does not store a password.
 
