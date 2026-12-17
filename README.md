@@ -1,5 +1,17 @@
 # CS-340: Client/Server Development
 
+## Grazioso Salvare Dashboard
+
+This Project Two dashboard connects Python and Dash to the Austin Animal Center Outcomes data in MongoDB through the reusable CRUD module. It provides water rescue, mountain or wilderness rescue, and disaster rescue or individual tracking filters, an interactive animal records table, a breed distribution chart, a geolocation map, and a reset option.
+
+### Portfolio code
+
+- [ProjectTwoDashboard.ipynb](ProjectTwoDashboard.ipynb) — interactive dashboard and database connection test.
+- [CRUD_Python_Module.py](CRUD_Python_Module.py) — reusable MongoDB create, read, update, and delete operations.
+
+To run the dashboard in the course's Codio/Jupyter environment, place the notebook, CRUD module, and Grazioso Salvare Logo.png in the same directory. Open the notebook and run the dashboard cell with the MongoDB service available. Enter the course database password when prompted; the published notebook does not store a password.
+
+
 ## Grazioso Salvare — Project Two Portfolio Reflection
 
 ### How do you write programs that are maintainable, readable, and adaptable?
